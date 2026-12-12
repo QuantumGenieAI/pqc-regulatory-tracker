@@ -1,0 +1,92 @@
+[
+  {
+    "id": "uk-1",
+    "region": "uk",
+    "authority": "UK NCSC",
+    "scope": "Organisations planning migration",
+    "status": "guidance",
+    "target": "2028",
+    "action": "Define objectives, complete discovery and plan migration.",
+    "source": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+  },
+  {
+    "id": "uk-2",
+    "region": "uk",
+    "authority": "UK NCSC",
+    "scope": "Organisations planning migration",
+    "status": "guidance",
+    "target": "2031",
+    "action": "Complete priority migrations and refine the remaining plan.",
+    "source": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+  },
+  {
+    "id": "uk-3",
+    "region": "uk",
+    "authority": "UK NCSC",
+    "scope": "Organisations planning migration",
+    "status": "guidance",
+    "target": "2035",
+    "action": "Complete the transition across systems and services.",
+    "source": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines"
+  },
+  {
+    "id": "ca-1",
+    "region": "ca",
+    "authority": "Canadian Centre for Cyber Security",
+    "scope": "Government of Canada departments and agencies",
+    "status": "government roadmap",
+    "target": "2026-04",
+    "action": "Prepare the first departmental migration plan.",
+    "source": "https://www.cyber.gc.ca/sites/default/files/itsm.40.001-migration-post-quantum-cryptography-government-canada-e.pdf"
+  },
+  {
+    "id": "ca-2",
+    "region": "ca",
+    "authority": "Canadian Centre for Cyber Security",
+    "scope": "Government of Canada departments and agencies",
+    "status": "government roadmap",
+    "target": "2026-04",
+    "action": "Begin annual progress reporting.",
+    "source": "https://www.cyber.gc.ca/sites/default/files/itsm.40.001-migration-post-quantum-cryptography-government-canada-e.pdf"
+  },
+  {
+    "id": "ca-3",
+    "region": "ca",
+    "authority": "Canadian Centre for Cyber Security",
+    "scope": "Government of Canada departments and agencies",
+    "status": "government roadmap",
+    "target": "2031",
+    "action": "Complete high-priority systems by year end.",
+    "source": "https://www.cyber.gc.ca/sites/default/files/itsm.40.001-migration-post-quantum-cryptography-government-canada-e.pdf"
+  },
+  {
+    "id": "ca-4",
+    "region": "ca",
+    "authority": "Canadian Centre for Cyber Security",
+    "scope": "Government of Canada departments and agencies",
+    "status": "government roadmap",
+    "target": "2035",
+    "action": "Complete remaining systems by year end.",
+    "source": "https://www.cyber.gc.ca/sites/default/files/itsm.40.001-migration-post-quantum-cryptography-government-canada-e.pdf"
+  },
+  {
+    "id": "eu-1",
+    "region": "eu",
+    "authority": "European Commission / NIS Cooperation Group",
+    "scope": "EU Member States",
+    "status": "coordinated roadmap",
+    "target": "2026",
+    "action": "Start the transition by year end.",
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography"
+  },
+  {
+    "id": "eu-2",
+    "region": "eu",
+    "authority": "European Commission / NIS Cooperation Group",
+    "scope": "EU Member States",
+    "status": "coordinated roadmap",
+    "target": "2030",
+    "action": "Transition high-risk uses as soon as possible, by year end at the latest.",
+    "source": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography"
+  }
+]
