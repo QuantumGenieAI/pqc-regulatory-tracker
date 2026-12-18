@@ -88,5 +88,465 @@
     "target": "2030",
     "action": "Transition high-risk uses as soon as possible, by year end at the latest.",
     "source": "https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography"
+  },
+  {
+    "id": "us-1",
+    "region": "us",
+    "authority": "White House (NSM-10)",
+    "scope": "US federal government",
+    "status": "presidential memorandum",
+    "target": "2035",
+    "action": "Mitigate as much quantum risk as is feasible by 2035.",
+    "source": "https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/05/04/national-security-memorandum-on-promoting-united-states-leadership-in-quantum-computing-while-mitigating-risks-to-vulnerable-cryptographic-systems/"
+  },
+  {
+    "id": "us-2",
+    "region": "us",
+    "authority": "White House (EO 14306)",
+    "scope": "Federal agencies",
+    "status": "executive order",
+    "target": "2030-01",
+    "action": "Support TLS 1.3 or a successor protocol no later than 2 January 2030.",
+    "source": "https://www.govinfo.gov/content/pkg/DCPD-202500669/pdf/DCPD-202500669.pdf"
+  },
+  {
+    "id": "us-3",
+    "region": "us",
+    "authority": "White House (EO 14412)",
+    "scope": "High-value assets and high-impact federal systems, excluding national security systems",
+    "status": "executive order",
+    "target": "2030-12",
+    "action": "Use post-quantum cryptography for key establishment by 31 December 2030.",
+    "source": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
+  },
+  {
+    "id": "us-4",
+    "region": "us",
+    "authority": "White House (EO 14412)",
+    "scope": "High-value assets and high-impact federal systems, excluding national security systems",
+    "status": "executive order",
+    "target": "2031-12",
+    "action": "Use post-quantum cryptography for digital signatures by 31 December 2031.",
+    "source": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
+  },
+  {
+    "id": "us-5",
+    "region": "us",
+    "authority": "White House (EO 14412)",
+    "scope": "Covered federal contractors, through a proposed FAR amendment",
+    "status": "executive order (rulemaking pending)",
+    "target": "2030-12",
+    "action": "Comply with FIPS, including the post-quantum standards, by 31 December 2030.",
+    "source": "https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks"
+  },
+  {
+    "id": "us-6",
+    "region": "us",
+    "authority": "OMB (M-26-15)",
+    "scope": "Federal agencies, excluding national security systems",
+    "status": "federal policy",
+    "target": "2030-12",
+    "action": "Complete prioritised migration of key establishment, mitigating as much quantum risk as feasible by 31 December 2030.",
+    "source": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf"
+  },
+  {
+    "id": "us-7",
+    "region": "us",
+    "authority": "OMB (M-26-15)",
+    "scope": "Federal agencies, excluding national security systems",
+    "status": "federal policy",
+    "target": "2031",
+    "action": "Migrate digital signatures for the prioritised systems (phase 4).",
+    "source": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf"
+  },
+  {
+    "id": "us-8",
+    "region": "us",
+    "authority": "OMB (M-26-15)",
+    "scope": "Federal agencies, excluding national security systems",
+    "status": "federal policy",
+    "target": "2035",
+    "action": "Complete migration of the remaining systems (phase 5).",
+    "source": "https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf"
+  },
+  {
+    "id": "us-9",
+    "region": "us",
+    "authority": "NIST (IR 8547)",
+    "scope": "Systems using NIST-approved cryptography",
+    "status": "standards transition",
+    "target": "2030",
+    "action": "Deprecate quantum-vulnerable public-key algorithms (RSA, ECDSA, EdDSA, DH, ECDH, MQV) after 2030.",
+    "source": "https://csrc.nist.gov/pubs/ir/8547/final"
+  },
+  {
+    "id": "us-10",
+    "region": "us",
+    "authority": "NIST (IR 8547)",
+    "scope": "Systems using NIST-approved cryptography",
+    "status": "standards transition",
+    "target": "2035",
+    "action": "Disallow quantum-vulnerable public-key algorithms under NIST standards after 2035.",
+    "source": "https://csrc.nist.gov/pubs/ir/8547/final"
+  },
+  {
+    "id": "us-11",
+    "region": "us",
+    "authority": "NSA (CNSA 2.0)",
+    "scope": "National security systems",
+    "status": "national security requirement",
+    "target": "2025",
+    "action": "Support and prefer CNSA 2.0 for software and firmware signing, web browsers and servers, and cloud services.",
+    "source": "https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF"
+  },
+  {
+    "id": "us-12",
+    "region": "us",
+    "authority": "NSA (CNSA 2.0)",
+    "scope": "National security systems",
+    "status": "national security requirement",
+    "target": "2026",
+    "action": "Support and prefer CNSA 2.0 in traditional networking equipment such as VPNs and routers.",
+    "source": "https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF"
+  },
+  {
+    "id": "us-13",
+    "region": "us",
+    "authority": "NSA (CNSA 2.0 FAQ, citing CNSSP 15)",
+    "scope": "New national security system acquisitions",
+    "status": "national security requirement",
+    "target": "2027-01",
+    "action": "Require CNSA 2.0 algorithms in all new acquisitions from 1 January 2027.",
+    "source": "https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf"
+  },
+  {
+    "id": "us-14",
+    "region": "us",
+    "authority": "NSA (CNSA 2.0)",
+    "scope": "National security systems",
+    "status": "national security requirement",
+    "target": "2027",
+    "action": "Support and prefer CNSA 2.0 in operating systems.",
+    "source": "https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF"
+  },
+  {
+    "id": "us-15",
+    "region": "us",
+    "authority": "NSA (CNSA 2.0)",
+    "scope": "National security systems",
+    "status": "national security requirement",
+    "target": "2030",
+    "action": "Use CNSA 2.0 exclusively for software and firmware signing and in traditional networking equipment; niche equipment supports and prefers it.",
+    "source": "https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF"
+  },
+  {
+    "id": "us-16",
+    "region": "us",
+    "authority": "NSA (CNSA 2.0 FAQ, citing CNSSP 15)",
+    "scope": "National security system equipment and services",
+    "status": "national security requirement",
+    "target": "2030-12",
+    "action": "Phase out equipment and services that cannot support CNSA 2.0 by 31 December 2030.",
+    "source": "https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf"
+  },
+  {
+    "id": "us-17",
+    "region": "us",
+    "authority": "NSA (CNSA 2.0 FAQ, citing CNSSP 15)",
+    "scope": "National security systems",
+    "status": "national security requirement",
+    "target": "2031-12",
+    "action": "Use CNSA 2.0 algorithms as mandated by 31 December 2031.",
+    "source": "https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf"
+  },
+  {
+    "id": "us-18",
+    "region": "us",
+    "authority": "NSA (CNSA 2.0)",
+    "scope": "National security systems",
+    "status": "national security requirement",
+    "target": "2033",
+    "action": "Use CNSA 2.0 exclusively in web browsers and servers, cloud services, operating systems and niche equipment; update or replace custom and legacy applications.",
+    "source": "https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF"
+  },
+  {
+    "id": "eu-3",
+    "region": "eu",
+    "authority": "European Commission / NIS Cooperation Group",
+    "scope": "EU Member States",
+    "status": "coordinated roadmap",
+    "target": "2035",
+    "action": "Complete the transition for medium-risk use cases and for low-risk use cases as far as feasible.",
+    "source": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography"
+  },
+  {
+    "id": "eu-4",
+    "region": "eu",
+    "authority": "European Commission / NIS Cooperation Group",
+    "scope": "EU Member States",
+    "status": "coordinated roadmap",
+    "target": "2030",
+    "action": "Enable quantum-safe software and firmware upgrades by default.",
+    "source": "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography"
+  },
+  {
+    "id": "de-1",
+    "region": "de",
+    "authority": "BMDS, BMI and BSI (national guideline)",
+    "scope": "Organisations in Germany",
+    "status": "national guideline (recommendation)",
+    "target": "2026",
+    "action": "Complete preparation and planning (PQC readiness) and an initial cryptographic inventory.",
+    "source": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Krypto/Leitlinie-Umstellung-PQC.pdf?__blob=publicationFile&v=3"
+  },
+  {
+    "id": "de-2",
+    "region": "de",
+    "authority": "BMDS, BMI and BSI (national guideline)",
+    "scope": "Organisations in Germany",
+    "status": "national guideline (recommendation)",
+    "target": "2030",
+    "action": "Make high-risk use cases quantum-safe.",
+    "source": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Krypto/Leitlinie-Umstellung-PQC.pdf?__blob=publicationFile&v=3"
+  },
+  {
+    "id": "de-3",
+    "region": "de",
+    "authority": "BMDS, BMI and BSI (national guideline)",
+    "scope": "Organisations in Germany",
+    "status": "national guideline (recommendation)",
+    "target": "2035",
+    "action": "Make medium-risk use cases quantum-safe and complete migration for nearly all systems.",
+    "source": "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Krypto/Leitlinie-Umstellung-PQC.pdf?__blob=publicationFile&v=3"
+  },
+  {
+    "id": "de-4",
+    "region": "de",
+    "authority": "BSI (TR-02102-1, version 2026-01)",
+    "scope": "Applications with very high protection needs",
+    "status": "technical guideline",
+    "target": "2030",
+    "action": "Switch to quantum-safe methods by end 2030.",
+    "source": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-1.pdf?__blob=publicationFile"
+  },
+  {
+    "id": "de-5",
+    "region": "de",
+    "authority": "BSI (TR-02102-1, version 2026-01)",
+    "scope": "Users of BSI cryptographic recommendations",
+    "status": "technical guideline",
+    "target": "2031",
+    "action": "Use classical key agreement and encryption alone only until end 2031; afterwards only in hybrid form with a post-quantum KEM.",
+    "source": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-1.pdf?__blob=publicationFile"
+  },
+  {
+    "id": "de-6",
+    "region": "de",
+    "authority": "BSI (TR-02102-1, version 2026-01)",
+    "scope": "Users of BSI cryptographic recommendations",
+    "status": "technical guideline",
+    "target": "2035",
+    "action": "Expect classical signature schemes to be recommended only until end 2035.",
+    "source": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/TechGuidelines/TG02102/BSI-TR-02102-1.pdf?__blob=publicationFile"
+  },
+  {
+    "id": "fr-1",
+    "region": "fr",
+    "authority": "ANSSI",
+    "scope": "Most critical products seeking ANSSI qualification",
+    "status": "certification requirement (announced)",
+    "target": "2027",
+    "action": "Account for the quantum threat in qualification requirements.",
+    "source": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
+  },
+  {
+    "id": "fr-2",
+    "region": "fr",
+    "authority": "ANSSI",
+    "scope": "Other products seeking ANSSI qualification",
+    "status": "certification requirement (announced)",
+    "target": "2028",
+    "action": "Account for the quantum threat in qualification requirements.",
+    "source": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
+  },
+  {
+    "id": "fr-3",
+    "region": "fr",
+    "authority": "ANSSI",
+    "scope": "Sensitive systems",
+    "status": "agency recommendation",
+    "target": "2030",
+    "action": "Migrate sensitive systems to post-quantum cryptography and stop deploying products without it after end 2030.",
+    "source": "https://cyber.gouv.fr/actualites/avis-de-lanssi-sur-avancees-permises-par-lia-et-leur-impact-sur-la-cryptographie/"
+  },
+  {
+    "id": "nl-1",
+    "region": "nl",
+    "authority": "Dutch central government (Rijksbrede Quantumstrategie)",
+    "scope": "Central government organisations",
+    "status": "government policy target",
+    "target": "2026",
+    "action": "Include quantum risk in risk management and adopt a cryptography policy.",
+    "source": "https://zoek.officielebekendmakingen.nl/blg-1279064.pdf"
+  },
+  {
+    "id": "nl-2",
+    "region": "nl",
+    "authority": "Dutch central government (Rijksbrede Quantumstrategie)",
+    "scope": "Central government organisations",
+    "status": "government policy target",
+    "target": "2027",
+    "action": "Draft a PQC migration plan and prepare or run pilots.",
+    "source": "https://zoek.officielebekendmakingen.nl/blg-1279064.pdf"
+  },
+  {
+    "id": "nl-3",
+    "region": "nl",
+    "authority": "Dutch central government (Rijksbrede Quantumstrategie)",
+    "scope": "Central government organisations",
+    "status": "government policy target",
+    "target": "2028",
+    "action": "Set quantum-safe cryptography requirements in procurement.",
+    "source": "https://zoek.officielebekendmakingen.nl/blg-1279064.pdf"
+  },
+  {
+    "id": "nl-4",
+    "region": "nl",
+    "authority": "Dutch central government (Rijksbrede Quantumstrategie)",
+    "scope": "Central government organisations",
+    "status": "government policy target",
+    "target": "2030",
+    "action": "Complete migration of high-risk use cases; software and firmware use quantum-safe cryptography by default.",
+    "source": "https://zoek.officielebekendmakingen.nl/blg-1279064.pdf"
+  },
+  {
+    "id": "nl-5",
+    "region": "nl",
+    "authority": "Dutch central government (Rijksbrede Quantumstrategie)",
+    "scope": "Central government organisations",
+    "status": "government policy target",
+    "target": "2035",
+    "action": "Complete migration of medium-risk use cases and of low-risk use cases as far as possible.",
+    "source": "https://zoek.officielebekendmakingen.nl/blg-1279064.pdf"
+  },
+  {
+    "id": "dk-1",
+    "region": "dk",
+    "authority": "Danish national roadmap (kvantesikker.dk, with the Danish Defence Intelligence Service)",
+    "scope": "Organisations in Denmark",
+    "status": "national roadmap (recommendation)",
+    "target": "2029",
+    "action": "Fully migrate high-priority systems by end 2029.",
+    "source": "https://kvantesikker.dk/wp-content/uploads/2026/09/National_Roadmap_for_the_Transition_to_Post-Quantum_Cryptography.pdf"
+  },
+  {
+    "id": "dk-2",
+    "region": "dk",
+    "authority": "Danish national roadmap (kvantesikker.dk, with the Danish Defence Intelligence Service)",
+    "scope": "Organisations in Denmark",
+    "status": "national roadmap (recommendation)",
+    "target": "2034",
+    "action": "Fully migrate all systems.",
+    "source": "https://kvantesikker.dk/wp-content/uploads/2026/09/National_Roadmap_for_the_Transition_to_Post-Quantum_Cryptography.pdf"
+  },
+  {
+    "id": "sg-1",
+    "region": "sg",
+    "authority": "Cyber Security Agency of Singapore (Quantum-Safe Handbook V1)",
+    "scope": "Critical information infrastructure (CII) owners",
+    "status": "regulator requirement (non-statutory)",
+    "target": "2027-03",
+    "action": "Submit a quantum-safe migration plan to CSA by 31 March 2027.",
+    "source": "https://isomer-user-content.by.gov.sg/36/350e4bd5-fa25-4609-8e78-5e159d9da245/CSA%27s%20Quantum-Safe%20Handbook%20V1%20Dtd%2016%20Jul%2026.pdf"
+  },
+  {
+    "id": "sg-2",
+    "region": "sg",
+    "authority": "Cyber Security Agency of Singapore (Quantum-Safe Handbook V1)",
+    "scope": "New CII procurement",
+    "status": "regulator guidance",
+    "target": "2028-01",
+    "action": "From 1 January 2028, new CII systems should support quantum-safe algorithms or be ready for them.",
+    "source": "https://isomer-user-content.by.gov.sg/36/350e4bd5-fa25-4609-8e78-5e159d9da245/CSA%27s%20Quantum-Safe%20Handbook%20V1%20Dtd%2016%20Jul%2026.pdf"
+  },
+  {
+    "id": "sg-3",
+    "region": "sg",
+    "authority": "Cyber Security Agency of Singapore (Quantum-Safe Handbook V1)",
+    "scope": "CII computer systems",
+    "status": "regulator requirement (non-statutory)",
+    "target": "2031-12",
+    "action": "Complete quantum-safe migration across CII systems by 31 December 2031.",
+    "source": "https://isomer-user-content.by.gov.sg/36/350e4bd5-fa25-4609-8e78-5e159d9da245/CSA%27s%20Quantum-Safe%20Handbook%20V1%20Dtd%2016%20Jul%2026.pdf"
+  },
+  {
+    "id": "sg-4",
+    "region": "sg",
+    "authority": "Cyber Security Agency of Singapore (advisory)",
+    "scope": "Other organisations exposed to quantum risk",
+    "status": "advisory",
+    "target": "2027",
+    "action": "Aim to have a migration plan in place by end 2027.",
+    "source": "https://www.csa.gov.sg/alerts-and-advisories/advisories/advisory-on-quantum-safe-migration-for-organisations/"
+  },
+  {
+    "id": "sg-5",
+    "region": "sg",
+    "authority": "Cyber Security Agency of Singapore (advisory)",
+    "scope": "Other organisations exposed to quantum risk",
+    "status": "advisory",
+    "target": "2035",
+    "action": "Aim to complete migration by 2035.",
+    "source": "https://www.csa.gov.sg/alerts-and-advisories/advisories/advisory-on-quantum-safe-migration-for-organisations/"
+  },
+  {
+    "id": "au-1",
+    "region": "au",
+    "authority": "Australian Signals Directorate",
+    "scope": "Organisations in Australia",
+    "status": "guidance",
+    "target": "2026",
+    "action": "Have a refined plan for the transition to PQC by end 2026.",
+    "source": "https://www.cyber.gov.au/business-government/secure-design/planning-for-post-quantum-cryptography"
+  },
+  {
+    "id": "au-2",
+    "region": "au",
+    "authority": "Australian Signals Directorate",
+    "scope": "Organisations in Australia",
+    "status": "guidance",
+    "target": "2028",
+    "action": "Start the transition, beginning with critical systems and data, by end 2028.",
+    "source": "https://www.cyber.gov.au/business-government/secure-design/planning-for-post-quantum-cryptography"
+  },
+  {
+    "id": "au-3",
+    "region": "au",
+    "authority": "Australian Signals Directorate (ISM)",
+    "scope": "Organisations in Australia",
+    "status": "guidance",
+    "target": "2030",
+    "action": "Cease using traditional asymmetric cryptography (RSA, DH, ECDH, ECDSA) and complete the transition by end 2030.",
+    "source": "https://www.cyber.gov.au/business-government/secure-design/planning-for-post-quantum-cryptography"
+  },
+  {
+    "id": "jp-1",
+    "region": "jp",
+    "authority": "Cabinet Secretariat, National Cyber Office (interim report)",
+    "scope": "Japanese government systems",
+    "status": "government target",
+    "target": "2035",
+    "action": "Migrate to post-quantum cryptography, in principle, with 2035 as the target.",
+    "source": "https://www.cyber.go.jp/pdf/press/20251120_PQC_chukantorimatome.pdf"
+  },
+  {
+    "id": "hk-1",
+    "region": "hk",
+    "authority": "Hong Kong Monetary Authority (circular)",
+    "scope": "Hong Kong banking sector as a whole",
+    "status": "sector target",
+    "target": "2030",
+    "action": "Reach full sectoral quantum readiness on the HKMA preparedness index by 2030.",
+    "source": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260727-1-EN/20260727-1-EN.pdf"
   }
 ]
