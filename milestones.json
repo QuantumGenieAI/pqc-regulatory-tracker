@@ -217,7 +217,7 @@
     "status": "national security requirement",
     "target": "2027-01",
     "action": "Require CNSA 2.0 algorithms in all new acquisitions from 1 January 2027.",
-    "source": "https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf"
+    "source": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF"
   },
   {
     "id": "us-14",
@@ -247,7 +247,7 @@
     "status": "national security requirement",
     "target": "2030-12",
     "action": "Phase out equipment and services that cannot support CNSA 2.0 by 31 December 2030.",
-    "source": "https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf"
+    "source": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF"
   },
   {
     "id": "us-17",
@@ -257,7 +257,7 @@
     "status": "national security requirement",
     "target": "2031-12",
     "action": "Use CNSA 2.0 algorithms as mandated by 31 December 2031.",
-    "source": "https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf"
+    "source": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF"
   },
   {
     "id": "us-18",
@@ -548,5 +548,65 @@
     "target": "2030",
     "action": "Reach full sectoral quantum readiness on the HKMA preparedness index by 2030.",
     "source": "https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260727-1-EN/20260727-1-EN.pdf"
+  },
+  {
+    "id": "in-1",
+    "region": "in",
+    "authority": "Department of Science and Technology (National Quantum Mission task force report)",
+    "scope": "Indian critical information infrastructure (government, strategic, defence, power, telecom, transport, financial services)",
+    "status": "recommendation",
+    "target": "2027",
+    "action": "Have the foundations for post-quantum migration in place by 2027.",
+    "source": "https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf"
+  },
+  {
+    "id": "in-2",
+    "region": "in",
+    "authority": "Department of Science and Technology (National Quantum Mission task force report)",
+    "scope": "Indian critical information infrastructure (government, strategic, defence, power, telecom, transport, financial services)",
+    "status": "recommendation",
+    "target": "2028",
+    "action": "Migrate high-priority systems by 2028.",
+    "source": "https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf"
+  },
+  {
+    "id": "in-3",
+    "region": "in",
+    "authority": "Department of Science and Technology (National Quantum Mission task force report)",
+    "scope": "Other Indian enterprises",
+    "status": "recommendation",
+    "target": "2028",
+    "action": "Have the foundations for post-quantum migration in place by 2028.",
+    "source": "https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf"
+  },
+  {
+    "id": "in-4",
+    "region": "in",
+    "authority": "Department of Science and Technology (National Quantum Mission task force report)",
+    "scope": "Indian critical information infrastructure (government, strategic, defence, power, telecom, transport, financial services)",
+    "status": "recommendation",
+    "target": "2029",
+    "action": "Complete post-quantum adoption by 2029.",
+    "source": "https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf"
+  },
+  {
+    "id": "in-5",
+    "region": "in",
+    "authority": "Department of Science and Technology (National Quantum Mission task force report)",
+    "scope": "Other Indian enterprises",
+    "status": "recommendation",
+    "target": "2030",
+    "action": "Migrate high-priority systems by 2030.",
+    "source": "https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf"
+  },
+  {
+    "id": "in-6",
+    "region": "in",
+    "authority": "Department of Science and Technology (National Quantum Mission task force report)",
+    "scope": "Other Indian enterprises",
+    "status": "recommendation",
+    "target": "2033",
+    "action": "Complete post-quantum adoption by 2033.",
+    "source": "https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf"
   }
 ]
