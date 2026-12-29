@@ -19,23 +19,23 @@ Targets preserve the authority's granularity (YYYY or YYYY-MM). A year alone car
 
 ## Entries
 
-55 milestones across 12 jurisdictions. Last reviewed 18 December 2026.
+61 milestones across 13 jurisdictions. Last reviewed 18 December 2026. The India entries and the CNSA 2.0 FAQ entries were reviewed on 29 December 2026.
 
 ### United States (`region=us`)
 
 - [us-11](https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF) · 2025 · NSA (CNSA 2.0) · national security requirement · Support and prefer CNSA 2.0 for software and firmware signing, web browsers and servers, and cloud services.
 - [us-12](https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF) · 2026 · NSA (CNSA 2.0) · national security requirement · Support and prefer CNSA 2.0 in traditional networking equipment such as VPNs and routers.
 - [us-14](https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF) · 2027 · NSA (CNSA 2.0) · national security requirement · Support and prefer CNSA 2.0 in operating systems.
-- [us-13](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf) · 2027-01 · NSA (CNSA 2.0 FAQ, citing CNSSP 15) · national security requirement · Require CNSA 2.0 algorithms in all new acquisitions from 1 January 2027.
+- [us-13](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF) · 2027-01 · NSA (CNSA 2.0 FAQ, citing CNSSP 15) · national security requirement · Require CNSA 2.0 algorithms in all new acquisitions from 1 January 2027.
 - [us-15](https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF) · 2030 · NSA (CNSA 2.0) · national security requirement · Use CNSA 2.0 exclusively for software and firmware signing and in traditional networking equipment; niche equipment supports and prefers it.
 - [us-9](https://csrc.nist.gov/pubs/ir/8547/final) · 2030 · NIST (IR 8547) · standards transition · Deprecate quantum-vulnerable public-key algorithms (RSA, ECDSA, EdDSA, DH, ECDH, MQV) after 2030.
 - [us-2](https://www.govinfo.gov/content/pkg/DCPD-202500669/pdf/DCPD-202500669.pdf) · 2030-01 · White House (EO 14306) · executive order · Support TLS 1.3 or a successor protocol no later than 2 January 2030.
-- [us-16](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf) · 2030-12 · NSA (CNSA 2.0 FAQ, citing CNSSP 15) · national security requirement · Phase out equipment and services that cannot support CNSA 2.0 by 31 December 2030.
+- [us-16](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF) · 2030-12 · NSA (CNSA 2.0 FAQ, citing CNSSP 15) · national security requirement · Phase out equipment and services that cannot support CNSA 2.0 by 31 December 2030.
 - [us-3](https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks) · 2030-12 · White House (EO 14412) · executive order · Use post-quantum cryptography for key establishment by 31 December 2030.
 - [us-5](https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks) · 2030-12 · White House (EO 14412) · executive order (rulemaking pending) · Comply with FIPS, including the post-quantum standards, by 31 December 2030.
 - [us-6](https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf) · 2030-12 · OMB (M-26-15) · federal policy · Complete prioritised migration of key establishment, mitigating as much quantum risk as feasible by 31 December 2030.
 - [us-7](https://www.whitehouse.gov/wp-content/uploads/2026/06/M-26-15-Execution-of-the-Migration-to-Post-Quantum-Cryptography.pdf) · 2031 · OMB (M-26-15) · federal policy · Migrate digital signatures for the prioritised systems (phase 4).
-- [us-17](https://www.nsa.gov/Portals/75/documents/CNSA%20Suite%20documents%2009-2026/CSI_CNSA_2.0_FAQ_.pdf) · 2031-12 · NSA (CNSA 2.0 FAQ, citing CNSSP 15) · national security requirement · Use CNSA 2.0 algorithms as mandated by 31 December 2031.
+- [us-17](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0__FAQ_v2.2.PDF) · 2031-12 · NSA (CNSA 2.0 FAQ, citing CNSSP 15) · national security requirement · Use CNSA 2.0 algorithms as mandated by 31 December 2031.
 - [us-4](https://www.federalregister.gov/documents/2026/06/25/2026-12909/securing-the-nation-against-advanced-cryptographic-attacks) · 2031-12 · White House (EO 14412) · executive order · Use post-quantum cryptography for digital signatures by 31 December 2031.
 - [us-18](https://media.defense.gov/2025/May/30/2003728741/-1/-1/0/CSA_CNSA_2.0_ALGORITHMS.PDF) · 2033 · NSA (CNSA 2.0) · national security requirement · Use CNSA 2.0 exclusively in web browsers and servers, cloud services, operating systems and niche equipment; update or replace custom and legacy applications.
 - [us-1](https://bidenwhitehouse.archives.gov/briefing-room/statements-releases/2022/05/04/national-security-memorandum-on-promoting-united-states-leadership-in-quantum-computing-while-mitigating-risks-to-vulnerable-cryptographic-systems/) · 2035 · White House (NSM-10) · presidential memorandum · Mitigate as much quantum risk as is feasible by 2035.
@@ -112,6 +112,15 @@ Targets preserve the authority's granularity (YYYY or YYYY-MM). A year alone car
 
 - [hk-1](https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20260727-1-EN/20260727-1-EN.pdf) · 2030 · Hong Kong Monetary Authority (circular) · sector target · Reach full sectoral quantum readiness on the HKMA preparedness index by 2030.
 
+### India (`region=in`)
+
+- [in-1](https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf) · 2027 · Department of Science and Technology (National Quantum Mission task force report) · recommendation · Critical information infrastructure: have the foundations for post-quantum migration in place by 2027.
+- [in-2](https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf) · 2028 · Department of Science and Technology (National Quantum Mission task force report) · recommendation · Critical information infrastructure: migrate high-priority systems by 2028.
+- [in-3](https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf) · 2028 · Department of Science and Technology (National Quantum Mission task force report) · recommendation · Other enterprises: have the foundations for post-quantum migration in place by 2028.
+- [in-4](https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf) · 2029 · Department of Science and Technology (National Quantum Mission task force report) · recommendation · Critical information infrastructure: complete post-quantum adoption by 2029.
+- [in-5](https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf) · 2030 · Department of Science and Technology (National Quantum Mission task force report) · recommendation · Other enterprises: migrate high-priority systems by 2030.
+- [in-6](https://www.dst.gov.in/static/uploads/2026/07/dba5f97fa8f4c8db5ef668306548a470.pdf) · 2033 · Department of Science and Technology (National Quantum Mission task force report) · recommendation · Other enterprises: complete post-quantum adoption by 2033.
+
 ## Reviewed, no dated milestone
 
 These sources were checked on 18 December 2026 and set no public deadline, so they have no rows:
@@ -123,7 +132,7 @@ These sources were checked on 18 December 2026 and set no public deadline, so th
 - **New Zealand, NZISM** (v3.9): no post-quantum cryptographic systems approved yet. [NZISM](https://nzism.gcsb.govt.nz/ism-document/pdf/Section/12224)
 - **G7 Cyber Expert Group** (January 2026): states that it does not set guidance or regulatory expectations. [Statement](https://home.treasury.gov/system/files/136/G7-CEG-Quantum-Roadmap.pdf)
 
-Reported dates for India (DST task force, RBI committee) and South Korea could not be confirmed from primary sources and are not included.
+Reported dates for India's RBI committee and for South Korea could not be confirmed from primary sources and are not included.
 
 For updates, keep IDs stable, cite a primary source and include the relevant scope in your pull request.
 
